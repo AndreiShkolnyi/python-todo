@@ -1,0 +1,45 @@
+{% include 'layout.html' %}
+
+<section class="container">
+    <div class="card">
+        <div class="card-header">
+            Register
+        </div>
+        <div class="card-body">
+            <form action="" id="loginForm">
+                 <div class="form-group">
+                    <label for="first_name">First name</label>
+                    <input id="first_name" type="text" class="form-control" name="first_name" autocomplete="name" required>
+                </div>
+                 <div class="form-group">
+                    <label for="last_name">Last name</label>
+                    <input id="last_name" type="text" class="form-control" name="last_name" autocomplete="last_name" required>
+                </div>
+                <div class="form-group">
+                    <label for="name">Username</label>
+                    <input id="name" type="text" class="form-control" name="username" autocomplete="username" required>
+                </div>
+                 <div class="form-group">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" class="form-control" name="email" autocomplete="email" required>
+                </div>
+                 <div class="form-group">
+                    <label for="phone">Phone number</label>
+                    <input id="phone" type="number" class="form-control" name="phone" autocomplete="phone" required>
+                </div>
+               <div class="form-group">
+                    <label for="password">Password</label>
+                    <input id="password" type="password" class="form-control" name="password" autocomplete="password" required>
+                </div>
+                 <div class="form-group">
+                    <label for="verify_password">Verify Password</label>
+                    <input id="verify_password" type="password" class="form-control" name="verify_password" autocomplete="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Sign in</button>
+            </form>
+        </div>
+        <div class="card-footer text-muted">
+            <a href="/auth/login-page">Login</a>
+        </div>
+    </div>
+</section>

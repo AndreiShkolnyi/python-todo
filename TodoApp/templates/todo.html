@@ -1,0 +1,41 @@
+{% include 'layout.html' %}
+
+<section class="container">
+    <div class="card text-center">
+        <div class="card-header">
+            Todos
+        </div>
+        <div class="card-body">
+            <h5 class="card-title">
+                List of todos
+            </h5>
+            <p class="card-text">
+                Info
+            </p>
+
+            <table class="table table-hover">
+                <thead>
+                <tr>
+                    <th class="col">#</th>
+                    <th class="col">Info</th>
+                    <th class="col">Actions</th>
+                </tr>
+                </thead>
+                <tbody>
+                {% for todo in todos %}
+                {% if todo.complete == False %}
+                <tr class="pointer alert alert-success">
+                    <td>{{ loop.index}}</td>
+                    <td class="strike-through-td">{{todo.title}}</td>
+                    <td>
+                        <button onClick="window.location.href='edit-todo-page/{{todo.id}}'" type="button" class="btn btn-info">Edit</button>
+                    </td>
+                </tr>
+                {% endif %}
+                {% endfor %}
+                </tbody>
+            </table>
+            <a href="add-todo-page" class="btn btn-primary">Add a new todo!</a>
+        </div>
+    </div>
+</section>
